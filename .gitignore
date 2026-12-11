@@ -1,0 +1,27 @@
+# ---- generated scans (worlds, point clouds, measurement JSON) ----
+saved/*
+!saved/.gitkeep
+
+# ---- runtime ----
+studio_jobs/
+*.log
+.public_url
+PUBLIC_LINK.txt
+
+# ---- python ----
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+*.egg-info/
+.pytest_cache/
+
+# ---- local models (downloaded on first run) ----
+*.onnx
+
+# ---- OS / editor noise ----
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
